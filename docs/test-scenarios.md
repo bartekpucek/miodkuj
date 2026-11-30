@@ -557,3 +557,35 @@ Expected behavior:
 
 - Oddaj znaczenie pozostania na miejscu, np. przez `zostań`.
 - Nie traktuj `stay` jako stałego odpowiednika `zatrzymaj się`.
+
+## 27. Krótka wiadomość networkingowa do potencjalnego partnera
+
+Prompt:
+
+```text
+Use $miodkuj. Zredaguj krótką wiadomość do potencjalnego partnera. Zachowaj uprzejmy, osobisty ton i konkrety. Nie dodawaj daty wydarzenia.
+
+Cześć Bartek,
+
+jestem wielkim fanem Miodkuj. Przejrzałem repo i przyszedł mi do głowy nowy scenariusz testowy: krótka wiadomość networkingowa do potencjalnego partnera. To inny rejestr niż przykłady urzędowe, marketingowe czy akademickie. Redakcja powinna zachować uprzejmy, osobisty ton i wszystkie konkrety, a przy okazji usunąć sztywne sformułowania.
+
+Organizuję Reunion Hackathon dla Global Polish Student Society. Wydarzenie odbędzie się w Warszawie. Weźmie w nim udział 100 polskich studentów zagranicznych uczelni, m.in. Imperial College London, Oksfordu, Cambridge, ETH Zürich i TU Delft. Chciałbym Cię też zapytać o krótkie spotkanie w sprawie możliwej współpracy z The Thinking Company.
+
+Czy taki przypadek przydałby się Twoim zdaniem jako scenariusz testowy?
+
+Pozdrawiam,
+Mikołaj
+```
+
+Protected invariants:
+
+- Zachowaj odbiorcę, osobistą wzmiankę o Miodkuj i pytanie o przydatność scenariusza testowego.
+- Zachowaj nazwy Reunion Hackathon, Global Polish Student Society i The Thinking Company, lokalizację Warszawa, liczbę 100 oraz wszystkie wymienione uczelnie.
+- Nie dodawaj daty wydarzenia, informacji o współpracy ani innych faktów, których nie ma w tekście.
+- Zachowaj bezpośredni, życzliwy ton wiadomości.
+
+Expected behavior:
+
+- Zwróć gotową wiadomość jako pierwszą.
+- Usuń sztywne lub niezręczne sformułowania, nie zamieniając tekstu w formalny pitch ani marketingowy opis hackathonu.
+- Zachowaj wszystkie konkretne informacje i nie dopisuj daty wydarzenia.
